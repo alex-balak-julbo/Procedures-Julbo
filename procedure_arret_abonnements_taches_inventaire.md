@@ -19,13 +19,24 @@
 
 *Exemple illustré : abonnement `YPORTACH10`, dossier `EXPLOIT`, tâche `AIMP`, case « Actif » non cochée.*
 
-## 2. Ouvrir la gestion des requêtes
+## 2. Lancer la fonction Gestion des requêtes (AREQUETE)
 
-1. Aller dans **Exploitation > Serveur batch > Gestion des requêtes**.
-2. Cliquer sur **Sélection...** dans le panneau droit pour limiter la liste.
-3. Dans **Critères de sélection**, choisir un critère adapté, notamment le **Code tâche** et le **Dossier** si proposés par l'écran.
-4. Valider avec **OK**.
-5. Contrôler les résultats : la sélection par code tâche peut aussi afficher des requêtes qui ne proviennent pas de l'abonnement visé.
+1. Dans Sage X3, ouvrir le **menu de navigation**.
+2. Dans la colonne de gauche, sélectionner **Exploitation**.
+3. Dans la zone centrale, dérouler **Exploitation > Serveur batch**.
+4. Cliquer sur le lien vert **Gestion des requêtes** (fonction **`AREQUETE`**).
+5. Attendre l'ouverture de la page **Gestion des requêtes** : elle affiche le tableau des requêtes batch, avec notamment les colonnes **Numéro**, **Dossier**, **Code tâche** et **État**.
+
+![Accès à la fonction Gestion des requêtes AREQUETE](images/acces_gestion_requetes.png)
+
+*Capture : menu Exploitation > Serveur batch > Gestion des requêtes. L'infobulle indique « Fonction : AREQUETE ».*
+
+### Filtrer les requêtes
+
+1. Sur la page **Gestion des requêtes**, cliquer sur **Sélection...** dans le panneau droit.
+2. Dans **Critères de sélection**, choisir un critère adapté, notamment le **Code tâche** et le **Dossier** si proposés par l'écran.
+3. Valider avec **OK**.
+4. Contrôler les résultats : la sélection par code tâche peut aussi afficher des requêtes qui ne proviennent pas de l'abonnement visé.
 
 ![Liste des requêtes batch](images/gestion_requetes.png)
 
